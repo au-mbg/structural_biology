@@ -22,7 +22,6 @@ nedenfor.
 det motiv, de RNA-enheder bliver holdt sammen af i KL1 og KL2?
 
 ::: {.callout-solution}
-**Svar:**\
 Kvarternære interaktioner (mellem to separate molekyler, 5 point),
 kissing-loop interaktioner (5 point).
 :::
@@ -36,7 +35,6 @@ er involveret i stacking-interaktioner mellem de to loops? Angiv
 basetype og sekvensnummer.
 
 ::: {.callout-solution}
-**Svar:**\
 C5-U21 stack (4 point).\
 U6-G110 stack (3 point).\
 G11-G23 stack (3 point).
@@ -48,7 +46,6 @@ sekvensnummer)? Beskriv i hvert tilfælde hvilken type interaktion, der
 er tale om.
 
 ::: {.callout-solution}
-**Svar:**\
 De symmetriske basepar A66-G92 og A89-G69 er trans-WS
 (trans-Watson-Crick-Sugar edge, 5 point).\
 De symmetriske basepar G88-A91 og G65-A68 er trans-HS
@@ -71,7 +68,6 @@ med en forklaring på resultaterne observeret for de specifikke
 mutationer af KL1 og KL2.
 
 ::: {.callout-solution}
-**Svar:**\
 Forsøget viser at t1 har en aktiverende effekt på 5TU (5 point).\
 Mutationerne i KL1 og KL2 viser at når KL1 og KL2 brydes går aktiviteten
 ned og når KL1 og KL2 gendannes går aktiviteten op (5 point).
@@ -93,7 +89,7 @@ der generelt gør sig gældende for R-enzymer og hvordan disse påvirker
 den katalytiske proces.
 
 ::: {.callout-solution}
-**Svar:** R-enzymer benytter sig af generel syre/base-katalyse og
+R-enzymer benytter sig af generel syre/base-katalyse og
 metalionkatalyse. En Mg^2+^-ion kræves for at arrangere og aktivere et
 vandmolekyle, der angriber det phosphoratom, der bygger bro mellem to
 nukleotider, hvilket bryder phosphodiesterbindingen. Vandmolekylet
@@ -114,7 +110,7 @@ princip, der gør sig gældende for de to sekvenser. Hvordan afspejles
 dette princip i R-enzymernes struktur?
 
 ::: {.callout-solution}
-**Svar:** EcoRV genkender GATATC og kløver efter GA, hvor EcoRI
+EcoRV genkender GATATC og kløver efter GA, hvor EcoRI
 genkender GAATTC og kløver efter G. Begge sekvenser er palindromiske,
 hvilket er vigtigt fordi R-enzymerne er homodimerer, der genkender
 symmetrisk DNA.
@@ -136,7 +132,7 @@ ud fra de målte data og bestem K~m~. Hvad er enheden for K~m~ og hvad
 repræsenterer tallet?
 
 ::: {.callout-solution}
-**Svar:** I Eadie-Hofstee diagrammet afsættes den intielle hastighed (v)
+I Eadie-Hofstee diagrammet afsættes den intielle hastighed (v)
 som funktion af v/S, hvor S er substratkoncentrationen.
 
 I dette tilfælde er Km \~ -(0.15-0.5)/(0.040-0.015) = 14 nM.
@@ -153,12 +149,13 @@ hvilken tilstand (før/efter kløvning) enzym-DNA-komplekset befinder sig
 i samt hvordan det ses.
 
 ::: {.callout-solution}
-**Svar:** PDB-filen indeholder én kæde af EcoRI og én DNA-streng. Ved
+PDB-filen indeholder én kæde af EcoRI og én DNA-streng. Ved
 hjælp af kommandoerne,
 
+```default
 fetch 1qps, type=pdb1
-
 split_states 1qps
+```
 
 kan man generere den biologiske samling. Dette kan også gøres med
 symmetriekspansion (sym_exp) og efterfølgende udvælgelse af de
@@ -181,7 +178,7 @@ receptorer og beskriv hvordan genkendelsen af sødestoffer adskiller sig
 fra dette.
 
 ::: {.callout-solution}
-**Svar:** Odoranter genkendes molekylært i små lommer på overfladen af
+Odoranter genkendes molekylært i små lommer på overfladen af
 den membranbundne odorantreceptor og det er specielt antallet og
 placeringen af funktionelle grupper, der er vigtig. Det er i høj grad
 stoffernes form snarere end deres kemiske egenskaber, der genkendes,
@@ -207,7 +204,7 @@ transmembrane område. Kom med forslag til hvorfor der er områder af
 proteinerne, der har henholdsvis den ene eller anden funktion.
 
 ::: {.callout-solution}
-**Svar:** De røde områder er meget variable aminosyrer og de blå områder
+De røde områder er meget variable aminosyrer og de blå områder
 meget konserverede aminosyrer. Bitterreceptoren er mere variant på
 ydersiden mens odorantreceptoren er mere variant i det transmembrane
 område. Grunden til at der er mange variable områder kan dels skyldes
@@ -237,49 +234,34 @@ på hvid baggrund med forskellige farver for hver monomer samt liganden i
 PyMOL-scriptet.
 
 ::: {.callout-solution}
-Svar: Foldningsklassen er alpha og kanalen er en homotetramer.
+Foldningsklassen er alpha og kanalen er en homotetramer.
 
 Eksempel på script og resulterende figur:
 
+```default
 reinitialize
-
 fetch 7lig, MhOR
-
 hide all
-
 show cartoon, chain A+B+C+D
-
 select DEET, resn DE3
-
 show sticks, DEET
-
 util.cnc DEET
-
 color skyblue, chain A
-
 color forest, chain B
-
 color firebrick, chain C
-
 color purple, chain D
-
 bg_color white
 
-set_view (\\
-
-0.886480570, -0.460420191, -0.046539988,\\
-
-0.459967166, 0.887695789, -0.020647712,\\
-
-0.050820164, -0.003102819, 0.998702824,\\
-
-0.000000000, 0.000000000, -360.913269043,\\
-
-154.437133789, 154.522872925, 148.109680176,\\
-
+set_view (
+0.886480570, -0.460420191, -0.046539988,
+0.459967166, 0.887695789, -0.020647712,
+0.050820164, -0.003102819, 0.998702824,
+0.000000000, 0.000000000, -360.913269043,
+154.437133789, 154.522872925, 148.109680176,
 299.514251709, 422.312316895, -20.000000000 )
+```
 
-![](figures/exam_2024_2/opgave-3-figur-3.png){.lightbox width="90%" fig-align="center"}
+![](figures/exam_2024_2/opgave-3-figur-3.png){.lightbox width="60%" fig-align="center"}
 :::
 
 **Spørgsmål 4.** Analysér interaktionen mellem DEET og ionkanalen i
@@ -289,7 +271,7 @@ hvordan binding af et duftstof til ionkanalen kan give anledning til et
 nervesignal.
 
 ::: {.callout-solution}
-**Svar:** DEET ligger i en primært hydrofobisk lomme bestående af store
+DEET ligger i en primært hydrofobisk lomme bestående af store
 og mellemstore hydrofobe aminosyrerester som Tyr380, Val88, Tyr383,
 Tyr91 og Ile213.
 
@@ -307,7 +289,7 @@ passage af flere typer kationer, såsom Na^+^, K^+^ og Ca^2+^.
 enkelt iontype.
 
 ::: {.callout-solution}
-**Svar:** I modsætning til de meget selektive kanaler (f.eks.
+I modsætning til de meget selektive kanaler (f.eks.
 K^+^-kanaler) mangler acetylcholinreceptoren et selektivitetsfilter.
 Dens porediameter og ladningsfordeling er optimeret til hurtig ionflux
 snarere end selektivitet.
@@ -317,7 +299,7 @@ snarere end selektivitet.
 til repolariseringsfasen af et aktionspotentiale.
 
 ::: {.callout-solution}
-**Svar:** Spændingsstyrede K⁺-kanaler åbner sig under
+Spændingsstyrede K⁺-kanaler åbner sig under
 repolariseringsfasen, så K⁺ kan strømme ud af cellen, hvilket
 genopretter membranpotentialet til dets hviletilstand.
 :::
@@ -326,7 +308,7 @@ genopretter membranpotentialet til dets hviletilstand.
 specificitet for K⁺-ioner over mindre ioner som Na⁺?
 
 ::: {.callout-solution}
-**Svar:** Det er energetisk favorabelt for K⁺-ioner at koordineres i
+Det er energetisk favorabelt for K⁺-ioner at koordineres i
 selektivititsfiltret da desolveringsenergien er mindre end
 resolvereingsenergien i selektivitetsfiltret. Koordineringen af Na⁺ er
 ikke optimal i selektivitetsfiltret og det er derfor ikke energetisk
@@ -339,21 +321,23 @@ Kaliblock er et lægemiddel, der hæmmer spændingsstyrede K⁺-kanaler.
 vil påvirke varigheden af et aktionspotentiale.
 
 ::: {.callout-solution}
-**Svar:** Inhibering af spændingsstyrede K^+^-kanaler ville forhindre
+Inhibering af spændingsstyrede K^+^-kanaler ville forhindre
 eller forsinke repolarisering af membranen og vil føre til et forlænget
 aktionspotentiale.
 :::
 
 ## Opgave 5
 
-![](figures/exam_2024_2/opgave-5-figur-1.png){.lightbox width="90%" fig-align="center"}Enzymet UDP-N-acetylglucosamine diphosphorylase
+![](figures/exam_2024_2/opgave-5-figur-1.png){.lightbox width="100%" fig-align="center"}
+
+Enzymet UDP-N-acetylglucosamine diphosphorylase
 (UAP) katalyserer reaktioner af typen nedenfor.
 
 **Spørgsmål 1.** Hvad er konfigurationen omkring det anomere carbon i
 phosphatidyl-N-acetylglucosamine?
 
 ::: {.callout-solution}
-**Svar:** Det er en α-konfiguration, idet phosphatgruppen er på modsat
+Det er en α-konfiguration, idet phosphatgruppen er på modsat
 side af ringen i forhold til C6-positionen.
 :::
 
@@ -362,13 +346,13 @@ der forårsager sovesyge) er bestemt eksperimentelt i kompleks med en
 inhibitor. I figuren nedenfor er vist det centrale nukleotid bindende
 domæne i TbUAP som cartoon.
 
-![](figures/exam_2024_2/opgave-5-figur-2.png){.lightbox width="90%" fig-align="center"}
+![](figures/exam_2024_2/opgave-5-figur-2.png){.lightbox width="60%" fig-align="center"}
 
 **Spørgsmål 2.** Hvilken foldningsklasse tilhører det nukleotidbindende
 domæne?
 
 ::: {.callout-solution}
-**Svar:** Domænet tilhører αβ klassen, mere specifikt α/β.
+Domænet tilhører αβ klassen, mere specifikt α/β.
 :::
 
 Bindingsstedet for inhibitoren er lokaliseret i interface mellem det
@@ -383,7 +367,7 @@ TbUAP, men kun inhibitoren af TbUAP ses.
 dit svar.
 
 ::: {.callout-solution}
-**Svar:** Nej, det vil den ikke. I hvert fald ikke i det samme site, da
+Nej, det vil den ikke. I hvert fald ikke i det samme site, da
 det er blokeret af en argininsidekæde (forrest i billedet) og en
 aspartatrest bagest.
 :::
@@ -393,7 +377,7 @@ proteiner og forklar hvorfor inhibitoren eventuelt kan være anvendelig
 til behandling af sovesyge.
 
 ::: {.callout-solution}
-**Svar:** UAP er essentielt for modifikation af proteoglycaner, idet
+UAP er essentielt for modifikation af proteoglycaner, idet
 dannelsen af intermediatet, UDP-hexose, er essentielt som substrat for
 glykosyltransferaser involveret i modfikation af glykosyleringer i
 Golgi. Et inhiberet UAP-enzym vil derfor medføre at modifikation af
