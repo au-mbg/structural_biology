@@ -1,7 +1,6 @@
 ---
 title: BMSF 2025 eksamen
 subtitle: December 2025
-date: 12-1-2025
 ---
 
 ## Opgave 1
@@ -12,7 +11,7 @@ central rolle i at regulere appetit og metabolisme. Det binder til GLP-1
 receptor i plasmamembranen og aktiverer signaltransduktion via G
 proteiner, som det ses på figuren herunder.
 
-![](figures/exam_2025_1/opgave-1-figur-1.png){.lightbox width="90%" fig-align="center"}
+![](figures/exam_2025_1/opgave-1-figur-1.png){.lightbox width="70%" fig-align="center"}
 
 **Spørgsmål 1.** Lav et PyMOL script der sammenligner inaktiv receptor
 (PDB 6LN2) med GLP-1 bundet receptor (PDB 6X18) ved at lave en
@@ -21,8 +20,7 @@ strukturel alignment. Vis kun selve receptor proteinet og ligand
 skal indeholde script og resulterende billede.
 
 ::: {.callout-solution}
-Svar:
-
+```
 reinit
 fetch 6X18
 fetch 6LN2
@@ -34,7 +32,7 @@ hide everything, chain B & 6X18
 hide everything, chain G & 6X18
 hide everything, chain N & 6X18
 color red, chain P & 6X18
-
+```
 ![](figures/exam_2025_1/opgave-1-figur-2.png){.lightbox width="90%" fig-align="center"}
 :::
 
@@ -44,8 +42,6 @@ sidekæde-interaktioner. Hvordan fører denne binding til
 konformationsændring og signaltransduktion?
 
 ::: {.callout-solution}
-Svar:
-
 For at beskrive GLP-1s binding til GLP-1 receptor selekteres GLP-1 og
 der bruges "Find polar contacts to other atoms in object". Overordnet
 kan man se at GLP-1 binder med ene ende imellem 7TM alfa-helixer og med
@@ -76,8 +72,6 @@ ihht. din strukturelle analyse fra spørgsmål 1, hvordan Extendin-4
 forlænger effekten.
 
 ::: {.callout-solution}
-Svar:
-
 Identitetsscore = 16/(15+16) = 52%
 
 Tabel i figur 10.7 i Berg 10 viser Blosum-62 substitutionsmatricen, der
@@ -95,9 +89,7 @@ substitutioner og modifikationer (se figur herunder), der gør det mere
 resistent mod proteolytisk kløvning og forsinker udskillelse fra
 kroppen, hvilket gør at man kun skal tage en dosis en gang om ugen.
 
-![](figures/exam_2025_1/opgave-1-figur-4.svg){.lightbox width="90%" fig-align="center"}
-
-**Semaglutid**
+![**Semaglutid**](figures/exam_2025_1/opgave-1-figur-4.svg){width="100%"}
 
 **Spørgsmål 4.** Undersøg semaglutid-bundet receptor (PDB 7KI0) ved at
 aligne den til GLP-1-bundet receptor (PDB 6X18). Er der forskel i
@@ -129,7 +121,7 @@ at oprense komplekset mellem RNase P og tRNA fra *E. coli* celler. Brug
 krystalstrukturen (PDB 3Q1Q) til at underbygge dit forslag.
 
 ::: {.callout-solution}
-Svar: Jeg vil umiddelbart bruge et His-tag på proteinet. Ved at kigge på
+Jeg vil umiddelbart bruge et His-tag på proteinet. Ved at kigge på
 krystalstrukturen (PDB 3Q1Q) kan jeg se at C-terminal er mere
 tilgængelig end N-terminal, så jeg vil sætte mit His-tag på
 C-terminalen. Til affinitetsoprensning bruges Ni-NTA søjle og der
@@ -150,7 +142,7 @@ og RNase P-A112, imellem tRNA-C85 og RNase P-G263 og imellem
 tRNA-G63-C71 og RNase P-A207?
 
 ::: {.callout-solution}
-Svar: Det er generelt uspecifik binding, da interaktioner er via
+Det er generelt uspecifik binding, da interaktioner er via
 stacking og backbone interaktioner -- undtagen tRNA 3'-ende hvor der er
 specifikke basepar.\
 tRNA-G19 og RNaseP-A112 er stacking interaktion.\
@@ -166,33 +158,22 @@ den sekundære struktur, der er vist i figur 1B, og find
 basepar-bevarende kovariationer i nedenstående alignment, hvor kun
 pseudoknuden er vist.
 
-Position i 3Q1Q: 50 330
-
-\| \|
-
-Basepar:
-\_\_\_\_\_\_\_\_\_\[\[.\[\[\[\[\[\_\_\_\_\_\_\_\_\_\]\]\]\]\]\]\]\_\_\_\_\_\_\_\_\_
-
-Sekvens_3Q1Q:
-\_\_\_\_\_\_\_\_\_AGUCCAUG\_\_\_\_\_\_\_\_\_CAUGGCU\_\_\_\_\_\_\_\_\_
-
-Sekvens_1:
-\_\_\_\_\_\_\_\_\_AGUCCGGA\_\_\_\_\_\_\_\_\_UCCGGCU\_\_\_\_\_\_\_\_\_
-
-Sekvens_2:
-\_\_\_\_\_\_\_\_\_AGUCCGGG\_\_\_\_\_\_\_\_\_CCCGGCU\_\_\_\_\_\_\_\_\_
-
-Sekvens_3:
-\_\_\_\_\_\_\_\_\_AGUCCAGG\_\_\_\_\_\_\_\_\_CCUGGCU\_\_\_\_\_\_\_\_\_
+```
+Position i 3Q1Q:        50                     330
+                        |                      |
+Basepar:       _________[[.[[[[[_________]]]]]]]_________
+Sekvens_3Q1Q:  _________AGUCCAUG_________CAUGGCU_________
+Sekvens_1:     _________AGUCCGGA_________UCCGGCU_________
+Sekvens_2:     _________AGUCCGGG_________CCCGGCU_________
+Sekvens_3:     _________AGUCCAGG_________CCUGGCU_________
+```
 
 ::: {.callout-solution}
-Svar:
-
-5'-AAGUCCAUG-3'
-
-\|\|\| \|\|\|\|\|
-
-3'-UUC-GGUAC-5'
+```
+5’-AAGUCCAUG-3’
+   ||| |||||
+3’-UUC-GGUAC-5’ 
+```
 
 Kovariationer: G-A55 og C-U226, G-U56 og C-A225, A-G57 og U-C224.
 :::
@@ -204,34 +185,25 @@ active site, der faciliterer kløvning at tRNA mellem position -1 og +1.
 
 Brug følgende script til at vise pseudoknudens rolle i active site:
 
+```
 reinit
-
 fetch 3Q1Q
-
 hide everything
-
 util.cbaw chain B
-
 util.cbay chain C
-
 show sticks, resi 50-57+322-330 & chain B
-
 show sticks, resi 1-2 & chain C
-
 show nb_spheres, resi 903
-
 zoom visible
-
 dist resi 903, 3q1q, mode=2
-
 hide labels
+```
 
 **Spørgsmål 4.** Hvilken rolle spiller U52 i active site og hvad gør
 katalysen mulig? Hvilken kemisk reaktion har ribozymet udført for at
 danne den korrekte 5'-ende på tRNAet?
 
 ::: {.callout-solution}
-Svar:\
 Active site indeholder Mg ion (MG903). Som i andre ribozymer må man
 antage at en OH gruppe har lavet en S~N~2-type nukleofilt angreb på
 fosfat-rygrad katalyseret af Mg ioner.
