@@ -101,7 +101,9 @@ aktiveres ligeledes af Asp74, der som generel base hjælper med at
 deprotonere og danne en nukleofil hydroxylion.
 :::
 
-![](figures/exam_2024_2/opgave-2-figur-1.png){.lightbox width="90%" fig-align="center"}R-enzymet EcoRI fra bakterien *Escherichia coli*
+![](figures/exam_2024_2/opgave-2-figur-1.png){.lightbox width="30%" fig-align="center"}
+
+R-enzymet EcoRI fra bakterien *Escherichia coli*
 er et af de mest kendte og anvendte restriktionsenzymer indenfor
 bioteknologi, da det både er meget aktivt og specifikt. Det genkender
 DNA-sekvensen GAATTC og klipper dsDNA som vist med grønt nedenfor:
@@ -123,7 +125,7 @@ inkuberet med forskellige koncentrationer af mærket DNA ved 27°C.
 Initielle reaktionshastigheder blev bestemt ved lineær regression af
 datapunkter målt fra 5-20 min.
 
-![](figures/exam_2024_2/opgave-2-figur-2.png){.lightbox width="90%" fig-align="center"}
+![](figures/exam_2024_2/opgave-2-figur-2.png){.lightbox width="70%" fig-align="center"}
 
 Det indsatte plot er et såkaldt Eadie-Hofstee diagram, hvor den
 katalytiske parameter K~m~ kan bestemmes som den negative hældning
@@ -196,7 +198,7 @@ Odorantreceptoren er membranbunden og tilhører klassen af 7TM-proteiner,
 der består af 7 transmembrane helicer. Dette gør sig også gældende for
 bitterreceptoren:
 
-![](figures/exam_2024_2/opgave-3-figur-1.png){.lightbox width="90%" fig-align="center"}
+![](figures/exam_2024_2/opgave-3-figur-1.png){.lightbox width="70%" fig-align="center"}
 
 **Spørgsmål 2.** Forklar hvad de røde og blå farver repræsenterer i
 figuren ovenfor og forklar hvordan de to receptortyper adskiller sig på
