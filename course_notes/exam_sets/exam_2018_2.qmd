@@ -13,6 +13,8 @@ der binder til DNA via to α-helicer (kaldet genkendelseshelicer).
 Strukturen af Trp repressor bundet til DNA kan ses i vedhæftede
 PyMOL-fil (**Trp repressor.pse**).
 
+{{< download-button path="../course_notes/exam_sets/files/2018\ reeksamen\ opg\ 1/Trp\ repressor.pse" filename="Trp-repressor.pse" >}}
+
 **Spørgsmål 1.** I hvilke DNA grooves binder Trp repressors to
 genkendelseshelicer? Mål afstanden mellem helicerne i de to grooves.
 Hvilken helixparameter svarer denne afstand til og hvorfor observeres
