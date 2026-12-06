@@ -304,6 +304,8 @@ Det humane protein proNGF udtrykkes med et
 signalpeptid og sekreteres til det ekstracellulære rum. Den fuldstændige
 sekvens af proteinet kan findes i vedhæftede fil (**proNGF.fasta**).
 
+{{< download-button path="../course_notes/exam_sets/files/2018\ reeksamen\ opg\ 5/proNGF.fasta" filename="proNGF.fasta" >}}
+
 **Spørgsmål 1.** Angiv den N-terminale aminosyre af proNGF efter
 kløvning med signal peptidase og forklar hvordan du er kommet frem til
 resultatet.

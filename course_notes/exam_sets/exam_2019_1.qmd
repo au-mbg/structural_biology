@@ -408,6 +408,8 @@ konsensus-struktur for TAR (sekvensen findes også i filen TAR.fasta).
 Hvor mange basepar findes i to forskellige typer på samme position? Hvor
 mange basepar findes i tre forskellige typer på samme position?
 
+{{< download-button path="../course_notes/exam_sets/files/2019\ eksamen\ opg\ 4/TAR.fasta" filename="TAR.fasta" >}}
+
 Link: <http://rna.tbi.univie.ac.at/cgi-bin/RNAWebSuite/RNAalifold.cgi>
 
 ::: {.callout-solution}

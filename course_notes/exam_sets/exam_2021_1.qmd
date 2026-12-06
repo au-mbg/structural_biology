@@ -59,6 +59,8 @@ indeholder et sæt datapunkter for en sådan standardkurve målt i vandig
 buffer ved 25°C. Opstil standardkurven og angiv og argumentér valg af
 konfidensinterval.
 
+{{< download-button path="../course_notes/exam_sets/files/2021\ eksamen\ opg\ 1/Chymotrypsin\ data.xlsx" filename="Chymotrypsin-data.xlsx" >}}
+
 ::: {.callout-solution}
 Svar: Data plottes i Excel:
 
@@ -160,6 +162,8 @@ mutationer i Omicron-varianten plottet på en model af Spike-proteinet
 (**F3**). RBD, der interagerer med ACE2-receptor har følgende
 mutationer: G339D, S371L, S373P, S375F, K417N, N440K, G446S, S477N,
 T478K, E484A, Q493R, G496S, Q498R, N501Y, Y505H.
+
+{{< download-button path="../course_notes/exam_sets/files/2021\ eksamen\ opg\ 2/Omicron-spike.pml" filename="Omicron-spike.pml" >}}
 
 **Spørgsmål 3.** Hvilke af disse mutationer sker i området, der er i tæt
 kontakt med ACE2-receptoren? Undersøg om disse mutationer har negativ

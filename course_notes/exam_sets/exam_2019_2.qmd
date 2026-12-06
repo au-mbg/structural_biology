@@ -180,6 +180,8 @@ cAMP-binding leder til en konformationsændring i CAP, der aktiverer
 DNA-bindingen. Kør scriptet CAP.pml i PyMOL og tryk F1 og F2 for at se
 strukturer af apo-CAP og cAMP-CAP.
 
+{{< download-button path="../course_notes/exam_sets/files/2019\ reeksamen\ opg\ 3/CAP.pml" filename="CAP.pml" >}}
+
 **Spørgsmål 2.** Hvad er afstanden mellem de to DNA-genkendelseshelicer
 i hhv. apo-CAP og cAMP-CAP og hvad svarer denne afstand til? *Hint:*
 Brug afstands-funktionen i PyMOL menuen Wizard/Measurement. Hvordan
