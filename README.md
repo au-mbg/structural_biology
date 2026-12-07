@@ -205,6 +205,32 @@ For reproducible date testing, temporarily replace `draft-after: "system-time"`
 with an ISO date in the relevant calendar, run the corresponding Pixi render,
 inspect `_site`, and restore `system-time` before committing.
 
+## Exporting examsets and TE files as pdf or word documents
+
+## Export of teaching material
+
+All TØ sessions and exam sets can be exported as editable Word documents and printable PDFs. All exports include solutions.
+
+Run the commands below from the root of the repository.
+
+| Command | Description |
+|---|---|
+| `pixi run export-all` | Export all teaching material |
+| `pixi run export-word` | Export all material as Word |
+| `pixi run export-pdf` | Export all material as PDF |
+| `pixi run export-te 1 4 10` | Export selected TØ sessions - in this example TE 1, 4 and 10|
+| `pixi run export-exam 2025` | Export exams from a specific year |
+| `pixi run export-exam 2025-2` | Export a specific exam set |
+
+For example to export TØ session 1,4 and 10 s as PDF only, use:
+
+`pixi run export-te 1 4 10 --format pdf`
+
+All generated documents are saved in the `exports/` folder.
+
+Custom exports do not overwrite the complete collections. The original `.qmd` source files remain unchanged.
+
+
 ## Authoring
 
 For authoring instructions see [AUTHORING.md](AUTHORING.md)
