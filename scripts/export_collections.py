@@ -255,6 +255,11 @@ def export_collection(
     content = f"""---
 title: "{title}"
 subtitle: "Instruktorversion"
+
+filters:
+  - ../_extensions/au-mbg/callout-solution/callout-solution.lua
+
+  
 format:
   docx:
     toc: true
