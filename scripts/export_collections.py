@@ -84,6 +84,14 @@ def prepare_content(file):
 
     content = file.read_text(encoding="utf-8")
 
+    # Remove download buttons from Word and PDF exports
+    content = re.sub(
+        r"\{\{<\s*download-button\b.*?>\}\}",
+        "",
+        content,
+        flags=re.DOTALL
+    )
+
     # Remove YAML metadata
     content = re.sub(
         r"\A---[ \t]*\r?\n.*?\r?\n---[ \t]*(?:\r?\n|$)",

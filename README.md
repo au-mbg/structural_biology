@@ -207,8 +207,6 @@ inspect `_site`, and restore `system-time` before committing.
 
 ## Exporting examsets and TE files as pdf or word documents
 
-## Export of teaching material
-
 All TØ sessions and exam sets can be exported as editable Word documents and printable PDFs. All exports include solutions.
 
 Run the commands below from the root of the repository.
