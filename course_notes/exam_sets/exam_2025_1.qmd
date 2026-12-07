@@ -1,6 +1,7 @@
 ---
 title: BMSF 2025 eksamen
 subtitle: December 2025
+date: 12-18-2025
 ---
 
 ## Opgave 1
