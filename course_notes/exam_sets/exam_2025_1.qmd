@@ -371,7 +371,7 @@ reaktionshastigheder (målt i µM/s):
 
 Excel fil med data er vedhæftet.
 
-{{< download-button path="../course_notes/files/E25-3-Data-opg-3.xlsx" filename="Data-opg-3.xlsx" >}}
+{{< download-button path="../files/E25-3-Data-opg-3.xlsx" filename="Data-opg-3.xlsx" >}}
 
 Bemærk at stof A og stof B ikke nødvendigvis svarer til hhv. Hit1 og
 Hit2!
