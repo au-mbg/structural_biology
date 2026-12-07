@@ -112,7 +112,7 @@ fluorescens-emissionen fra 100 nM mærket peptid under stigende
 koncentration af hver af de rekombinante protein-konstrukter.
 
 Data fra fluorescenstitreringen kan findes i den vedhæftede fil,
-Data_opgave_2.xlsx.
+Data_opgave_2.txt.
 
 {{< download-button path="../files/E17-E-O2-Data_Opgave_2.txt" filename="Data_Opgave_2.txt" >}}
 
