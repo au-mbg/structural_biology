@@ -13,7 +13,7 @@ der binder til DNA via to α-helicer (kaldet genkendelseshelicer).
 Strukturen af Trp repressor bundet til DNA kan ses i vedhæftede
 PyMOL-fil (**Trp repressor.pse**).
 
-{{< download-button path="../course_notes/exam_sets/files/2018\ reeksamen\ opg\ 1/Trp\ repressor.pse" filename="Trp-repressor.pse" >}}
+{{< download-button path="../files/E18-R-O1-Trp-repressor.pse" filename="Trp-repressor.pse" >}}
 
 **Spørgsmål 1.** I hvilke DNA grooves binder Trp repressors to
 genkendelseshelicer? Mål afstanden mellem helicerne i de to grooves.
@@ -304,7 +304,7 @@ Det humane protein proNGF udtrykkes med et
 signalpeptid og sekreteres til det ekstracellulære rum. Den fuldstændige
 sekvens af proteinet kan findes i vedhæftede fil (**proNGF.fasta**).
 
-{{< download-button path="../course_notes/exam_sets/files/2018\ reeksamen\ opg\ 5/proNGF.fasta" filename="proNGF.fasta" >}}
+{{< download-button path="../files/E18-R-O5-proNGF.fasta" filename="proNGF.fasta" >}}
 
 **Spørgsmål 1.** Angiv den N-terminale aminosyre af proNGF efter
 kløvning med signal peptidase og forklar hvordan du er kommet frem til

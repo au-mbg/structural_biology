@@ -137,13 +137,16 @@ dannelsen af produkt fra 1 nM enzym ved forskellige
 substratkoncentrationer. De eksperimentelle data kan findes i den første
 tabel i vedhæftede fil.
 
-{{< download-button path="../course_notes/exam_sets/files/2017\ reeksamen\ opg\ 2/Opgave 2.xlsx" filename="Opgave 2.xlsx" >}}
+{{< download-button path="../files/E17-R-O2-Opgave-2.xlsx" filename="Opgave-2.xlsx" >}}
 
 **Spørgsmål 4.** Bestem K~M~ og k~cat~ for mutanten.
 
 ::: {.callout-solution}
 K~M~ = 8.9\*10^-4^ M, k~cat~ = 8.9\*10^5^ 1/s (se vedhæftede svar i
 Excel)
+
+{{< download-button path="../files/E17-R-O2-Opgave-2-med-svar.xlsx" filename="Opgave-2-med-svar.xlsx" >}}
+
 :::
 
 ## Opgave 3
@@ -368,12 +371,12 @@ målt i mM.
 og angiv hvilken type inhibitor, indole udgør. Kom med en biokemisk
 forklaring på dette ud fra din viden om enzymet.
 
-{{< download-button path="../course_notes/exam_sets/files/2017\ reeksamen\ opg\ 5/Opgave\ 5.xlsx" filename="Opgave 5.xlsx" >}}
+{{< download-button path="../files/E17-R-O5-Opgave-5.xlsx" filename="Opgave-5.xlsx" >}}
 
 ::: {.callout-solution}
 Skæringen med y-aksen varierer mens linjerne samles i et punkt på den
 negative x-akse. Indole er en non-kompetitiv inhibitor.
 
-{{< download-button path="../course_notes/exam_sets/files/2017\ reeksamen\ opg\ 5/Opgave\ 5\ med\ svar.xlsx" filename="Opgave 5 med svar.xlsx" >}}
+{{< download-button path="../files/E17-R-O5-Opgave-5-med-svar.xlsx" filename="Opgave-5-med-svar.xlsx" >}}
 
 :::

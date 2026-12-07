@@ -60,7 +60,7 @@ Den vedhæftede PDB-fil Opgave1_nagbind.pdb indeholder et fragment af
 strukturen af AtCERK1 samt én af N-acetyl-glucosamineresterne fra det
 bundne fragment. 
 
-{{< download-button path="../course_notes/exam_sets/files/2018\ eksamen\ opg\ 1/Opgave1_nagbind.pdb" filename="Opgave1_nagbind.pdb" >}}
+{{< download-button path="../files/E18-E-O1-Opgave1_nagbind.pdb" filename="Opgave1_nagbind.pdb" >}}
 
 Åbn strukturen i PyMOL, vis den som sticks og centrér
 på C7 i N-acetyl-glucosaminresten med følgende kommando:
@@ -225,7 +225,7 @@ mens koncentrationen af inhibitoren varieres. Det vedhæftede Excel-ark
 Opgave2_data.xlsx indeholder en liste med kemiske skift målt via et
 NMR-signal fra kinasen og som en funktion af koncentrationen af SynPKI.
 
-{{< download-button path="../course_notes/exam_sets/files/2018\ eksamen\ opg\ 2/Opgave2_data.xlsx" filename="Opgave2_data.xlsx" >}}
+{{< download-button path="../files/E18-E-O2-Opgave2_data.xlsx" filename="Opgave2_data.xlsx" >}}
 
 **Spørgsmål 4.** Benyt NMR-titreringen til at bestemme K~d~ for SynPKI i
 forhold til kinasen.

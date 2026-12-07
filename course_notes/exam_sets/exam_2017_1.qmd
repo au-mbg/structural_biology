@@ -114,7 +114,7 @@ koncentration af hver af de rekombinante protein-konstrukter.
 Data fra fluorescenstitreringen kan findes i den vedhæftede fil,
 Data_opgave_2.xlsx.
 
-{{< download-button path="../course_notes/exam_sets/files/2017\ eksamen\ opg\ 2/Data_Opgave_2.txt" filename="Data_Opgave_2.txt" >}}
+{{< download-button path="../files/E17-E-O2-Data_Opgave_2.txt" filename="Data_Opgave_2.txt" >}}
 
 **Spørgsmål 1:** Plot fluorescens-målingerne fra titreringen af
 konstrukt 1 på en måde, der tillader bestemmelse af K~d~. Beskriv i

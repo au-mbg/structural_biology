@@ -319,7 +319,7 @@ følgende absorptionsmålinger ved 688 nm fra 0-60 sekunder for
 forskellige mængder RNA mellem 1 og 11 µl. Datasættet kan findes i den
 vedhæftede fil RNase.xlsx.
 
-{{< download-button path="../course_notes/exam_sets/files/2023\ eksamen\ opg\ 5/RNase\ A.xlsx" filename="RNase-A.xlsx" >}}
+{{< download-button path="../files/E23-E-O5-RNase.xlsx" filename="RNase.xlsx" >}}
 
 
   ---------------------------------------------------------------------------
@@ -371,7 +371,7 @@ start OD:
 
 ![](figures/exam_2023_1/opgave-5-figur-2.png){.lightbox width="90%" fig-align="center"}
 
-{{< download-button path="../course_notes/exam_sets/files/2023\ eksamen\ opg\ 5/RNase\ \(svar\).xlsx" filename="RNase-svar.xlsx" >}}
+{{< download-button path="../files/E23-E-O5-RNase-svar.xlsx" filename="RNase-svar.xlsx" >}}
 :::
 
 **Spørgsmål 3.** Hvilken mængde RNA er optimalt at bruge i forsøget med
