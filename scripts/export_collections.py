@@ -271,6 +271,7 @@ def make_heading(file, prefix):
 # Export collection
 # --------------------------------------------------
 
+
 def export_collection(
     folder,
     files,
@@ -286,10 +287,14 @@ def export_collection(
         else "student"
     )
 
+    show_solutions = (
+        "true" if version == "instructor" else "false"
+    )
+
     if not files:
         raise RuntimeError(f"No files found in {folder}")
 
-    collection = folder / "collection-export.qmd"
+    collection = folder / "_collection.qmd"
 
     if collection.exists():
         raise FileExistsError(
@@ -299,6 +304,11 @@ def export_collection(
     content = f"""---
 title: "{title}"
 subtitle: "{subtitle}"
+
+teaching:
+  show-solutions: {show_solutions}
+  default-solution-title: "Svar"
+  collapse-tips: true
 
 filters:
   - ../_extensions/au-mbg/callout-solution/callout-solution.lua
@@ -312,7 +322,11 @@ format:
     toc: true
     toc-depth: 1
     number-sections: false
-
+    margin:
+      left: 2cm
+      right: 2cm
+      top: 2.5cm
+      bottom: 2.5cm
 ---
 
 """
@@ -349,27 +363,17 @@ format:
                 [
                     "quarto",
                     "render",
-                    str(collection.relative_to(COURSE)),
-                    "--profile",
-                    version,
+                    collection.name,
                     "--to",
                     format_name
                 ],
-                cwd=COURSE,
+                cwd=folder,
                 check=True
             )
 
-
-            site_dir = COURSE / "_site"
-
-            if version == "instructor":
-                site_dir = site_dir / "instructor"
-
-            output = (
-                site_dir
-                / folder.relative_to(COURSE)
-                / f"collection-export.{extension}"
-)
+            output = collection.with_suffix(
+                f".{extension}"
+            )
 
             destination = (
                 EXPORTS / f"{output_name}.{extension}"
@@ -382,6 +386,7 @@ format:
     finally:
 
         collection.unlink(missing_ok=True)
+
 
 
 # --------------------------------------------------
