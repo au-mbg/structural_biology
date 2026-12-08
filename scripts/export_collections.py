@@ -38,9 +38,45 @@ parser.add_argument(
     default="both",
     help="Select output format"
 )
+parser.add_argument(
+    "--version",
+    choices=["student", "instructor"],
+    default="instructor",
+    help="Select student or instructor version"
+)
+
+
+parser.add_argument(
+    "-student",
+    action="store_const",
+    const="student",
+    dest="version",
+    help="Export without answers"
+)
+
+parser.add_argument(
+    "-pdf",
+    action="store_const",
+    const="pdf",
+    dest="format",
+    help="Export as PDF only"
+)
+
+parser.add_argument(
+    "-word",
+    action="store_const",
+    const="docx",
+    dest="format",
+    help="Export as Word only"
+)
 
 args = parser.parse_args()
 
+suffix = (
+    "instruktor"
+    if args.version == "instructor"
+    else "student"
+)
 
 # --------------------------------------------------
 # Helper functions
@@ -100,6 +136,7 @@ def prepare_content(file):
         count=1,
         flags=re.DOTALL
     )
+
 
     lines = content.splitlines()
     headings = []
@@ -239,13 +276,20 @@ def export_collection(
     files,
     title,
     output_name,
-    prefix
+    prefix,
+    version="instructor"
 ):
+
+    subtitle = (
+        "Instruktorversion"
+        if version == "instructor"
+        else "student"
+    )
 
     if not files:
         raise RuntimeError(f"No files found in {folder}")
 
-    collection = folder / "_collection.qmd"
+    collection = folder / "collection-export.qmd"
 
     if collection.exists():
         raise FileExistsError(
@@ -254,12 +298,11 @@ def export_collection(
 
     content = f"""---
 title: "{title}"
-subtitle: "Instruktorversion"
+subtitle: "{subtitle}"
 
 filters:
   - ../_extensions/au-mbg/callout-solution/callout-solution.lua
 
-  
 format:
   docx:
     toc: true
@@ -269,9 +312,7 @@ format:
     toc: true
     toc-depth: 1
     number-sections: false
-teaching:
-  show-solutions: true
-  default-solution-title: "Svar"
+
 ---
 
 """
@@ -310,7 +351,7 @@ teaching:
                     "render",
                     str(collection.relative_to(COURSE)),
                     "--profile",
-                    "instructor",
+                    version,
                     "--to",
                     format_name
                 ],
@@ -318,7 +359,17 @@ teaching:
                 check=True
             )
 
-            output = folder / f"_collection.{extension}"
+
+            site_dir = COURSE / "_site"
+
+            if version == "instructor":
+                site_dir = site_dir / "instructor"
+
+            output = (
+                site_dir
+                / folder.relative_to(COURSE)
+                / f"collection-export.{extension}"
+)
 
             destination = (
                 EXPORTS / f"{output_name}.{extension}"
@@ -359,7 +410,7 @@ if args.te is not None or args.exam is None:
 
     selected_files = select_te(te_files, args.te)
 
-    output_name = "TOE-instruktor"
+    output_name = f"TOE-{suffix}"
 
     if args.te is not None:
 
@@ -374,7 +425,8 @@ if args.te is not None or args.exam is None:
         files=selected_files,
         title="Strukturbiologi – TØ-opgaver",
         output_name=output_name,
-        prefix="TØ"
+        prefix="TØ",
+        version=args.version
     )
 
 
@@ -389,7 +441,7 @@ if args.exam is not None or args.te is None:
         args.exam
     )
 
-    output_name = "Eksamen-instruktor"
+    output_name = f"Eksamen-{suffix}"
 
     if args.exam is not None:
         output_name += "-" + "_".join(args.exam)
@@ -399,7 +451,8 @@ if args.exam is not None or args.te is None:
         files=selected_files,
         title="Strukturbiologi – Eksamensopgaver",
         output_name=output_name,
-        prefix="Eksamen"
+        prefix="Eksamen",
+        version=args.version
     )
 
 

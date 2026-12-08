@@ -111,11 +111,3 @@ description = "Export selected TØ sessions"
 [tasks.export-exam]
 cmd = "python scripts/export_collections.py --exam"
 description = "Export selected exam sets"
-
-[tasks.export-pdf]
-cmd = "python scripts/export_collections.py --format pdf"
-description = "Export all teaching material as PDF"
-
-[tasks.export-word]
-cmd = "python scripts/export_collections.py --format docx"
-description = "Export all teaching material as Word"
