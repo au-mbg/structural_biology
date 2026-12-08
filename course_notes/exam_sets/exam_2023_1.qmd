@@ -292,7 +292,7 @@ membranen når tetraethylammonium blokerer K^+^-kanalen. Hermed nedsættes
 frekvensen af nerveimpulserne og hjertet slår langsommere.
 :::
 
-## Opgave 5
+## Opgave 5 (ikke pensum)
 
 I laboratorieforsøget med RNase A benyttes methylene blue som indikator
 for nedbrydning af RNA.

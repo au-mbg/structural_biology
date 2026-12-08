@@ -131,14 +131,12 @@ konstant da S2 dwell time har ca. samme længde. Ligevægten er forskud
 imod høj FRET-tilstanden, S2. Altså er K~eq~ større.
 :::
 
-## Opgave 3
+## Opgave 3 (ikke pensum)
 
 Stoffet methylenblåt kan bruges til at bestemme koncentrationen af RNA i
 en opløsning.
 
 ![*Methylenblåt (chloridsalt)*](figures/exam_2021_2/opgave-3-figur-1.png){.lightbox width="50%" fig-align="center"}
-
-
 
 **Spørgsmål 1.** Beskriv hvordan methylenblåt interagerer med RNA, herunder
 hvilke typer af kemiske interaktioner, der finder sted samt hvilke
