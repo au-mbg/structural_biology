@@ -111,3 +111,15 @@ description = "Export selected TØ sessions"
 [tasks.export-exam]
 cmd = "python scripts/export_collections.py --exam"
 description = "Export selected exam sets"
+
+[tasks.export-material]
+cmd = "python scripts/export_material.py"
+description = "Export all exercise and exam materials"
+
+[tasks.export-material-te]
+cmd = "python scripts/export_material.py --te"
+description = "Export materials for selected TØ sessions"
+
+[tasks.export-material-exam]
+cmd = "python scripts/export_material.py --exam"
+description = "Export materials for selected exam sets"

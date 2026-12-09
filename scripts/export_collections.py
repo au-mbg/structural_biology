@@ -3,6 +3,7 @@ import subprocess
 import shutil
 import re
 import argparse
+import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 COURSE = ROOT / "course_notes"
@@ -70,7 +71,28 @@ parser.add_argument(
     help="Export as Word only"
 )
 
+parser.add_argument(
+    "-material",
+    action="store_true",
+    help="Export supporting material instead of documents"
+)
+
 args = parser.parse_args()
+
+if args.material:
+    command = [
+        sys.executable,
+        str(Path(__file__).with_name("export_material.py"))
+    ]
+
+    if args.te:
+        command.extend(["--te", *map(str, args.te)])
+
+    if args.exam:
+        command.extend(["--exam", *args.exam])
+
+    subprocess.run(command, check=True)
+    sys.exit(0)
 
 suffix = (
     "instruktor"
@@ -136,7 +158,6 @@ def prepare_content(file):
         count=1,
         flags=re.DOTALL
     )
-
 
     lines = content.splitlines()
     headings = []
