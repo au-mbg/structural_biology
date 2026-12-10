@@ -226,10 +226,14 @@ Optional shortcuts:
 | `-student` | Without answers |
 | `-pdf` | PDF only |
 | `-word` | Word only |
+| `-material` | Supporting files only (ZIP archive) |
+
 
 By default, documents are exported with answers in both formats.
 
-Example: `pixi run export-te 1 4 10 -student -pdf`. This command exports tø 1,4 and 10 without answers in pdf format
+Example: `pixi run export-te 1 4 10 -student -pdf`. This command exports tø 1,4 and 10 without answers in pdf format.
+Materials for exams and TE can be downloaded by using the command:
+'pixi run export-all -material'
 
 All documents are saved in the `exports/` directory.
 
