@@ -198,12 +198,16 @@ sekvensen af den relevante RNA hairpin:
 
 ![](figures/exam_2023_1/opgave-3.png){.lightbox width="100%" fig-align="center"}
 
-**Spørgsmål 1.** Angiv kovariationer mellem basepar i både stem-regionen
-og i den palindrome sekvens i loop-regionen.
+**Spørgsmål 1.** Angiv baseparbevarende ændringer i stammen og i den palindromiske sekvens i loopet. Angiv for hver ændring, om én eller begge positioner varierer.
 
 ::: {.callout-solution}
-Svar: Hairpin kovariation: UA -\> UG, Palindrom kovariation: CG -\> UA,
-GC -\> GU
+| Region | Baseparbevarende ændring | Positioner, der varierer |
+|---|---|---|
+| Stammen | U–A ↔ U–G | Kun anden position (A ↔ G) |
+| Den palindromiske sekvens i loopet | C–G ↔ U–A | Begge positioner (C ↔ U og G ↔ A) |
+| Den palindromiske sekvens i loopet | G–C ↔ G–U | Kun anden position (C ↔ U) |
+
+U–G og G–U er wobble-basepar, så parringen kan bevares, selv om kun én base ændres. C–G ↔ U–A er et eksempel på kompensatorisk kovariation, hvor begge positioner varierer, og parringen bevares.
 :::
 
 Strukturen af HIV KL-komplekset er blevet bestemt med både
