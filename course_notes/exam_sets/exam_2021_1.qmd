@@ -181,19 +181,13 @@ G446S=0, N501Y=-2, Q498R=1, G496S=0, Q493R=1, S477N=1, T478K=-1,
 E484A=-1.
 :::
 
-**Spørgsmål** **4.** Hvor mange og hvilke mutationer findes i området,
-der interagerer med antistof? Hvilken type af områder på Spike proteinet
-genkendes af antistoffer og hvilken type modifikationer kan hæmme
-antistofbinding?
+**Spørgsmål** **4.** Hvor mange af de markerede aminosyrepositioner ligger tæt på kontaktfladen mellem Spike-proteinet og antistoffet? Angiv aminosyretype og positionsnummer for hver ud fra den viste struktur. Hvilken type områder på Spike-proteinet genkendes af antistoffer, og hvilke modifikationer kan påvirke antistofbindingen?
 
 ::: {.callout-solution}
 Svar:
+5 point for at identificere de fire markerede aminosyrepositioner i NTD nær kontaktfladen: G142, V143, Y144 og Y145.
 
-5 point for 4 mutationer i NTD. Deletioner: G142-, V143-, Y144-, og
-Y145D.
-
-5 point for tilgængelig protein struktur på Spike proteinet genkendes,
-men glykosylering gemmer visse områder, så de ikke genkendes.
+5 point for at forklare, at antistoffet genkender en tilgængelig epitop på proteinets overflade, og at glykaner kan skærme en epitop og dermed gøre den mindre tilgængelig for antistoffet.
 :::
 
 ## Opgave 3
