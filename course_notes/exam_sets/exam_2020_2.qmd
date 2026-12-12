@@ -478,9 +478,5 @@ ved hydrofob interaktion og hydrogenbindinger.
 evne til at inficere en celle?
 
 ::: {.callout-solution}
-Svar:
-
-10 points for at deletionen kan påvirke konformationen af Spike domænet
-generelt og f.eks. påvirke ligevægten mellem den lukkede og åbne
-konformation.
+10 point for en begrundet hypotese. D1118H er en substitution fra aspartat til histidin. Udskiftningen kan ændre lokale interaktioner i Spike-proteinet og dermed forskyde ligevægten mellem den åbne og den lukkede konformation. Det kan påvirke, hvor ofte det receptorbindende domæne er tilgængeligt for binding til ACE2, og dermed virussets mulighed for at trænge ind i cellen.
 :::
